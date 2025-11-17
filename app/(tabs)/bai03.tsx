@@ -148,7 +148,7 @@ const Bai03 = () => {
 
           <View style={styles.weatherCard}>
             <View style={styles.weatherItem}>
-              <Text style={styles.weatherLabel}>🌡️ Nhiệt độ hiện tại:</Text>
+              <Text style={styles.weatherLabel}> Nhiệt độ hiện tại:</Text>
               <Text style={styles.weatherValue}>
                 {duLieuThoiTiet.nhietDo}°C
               </Text>
@@ -157,7 +157,7 @@ const Bai03 = () => {
             <View style={styles.separator} />
 
             <View style={styles.weatherItem}>
-              <Text style={styles.weatherLabel}>💨 Tốc độ gió:</Text>
+              <Text style={styles.weatherLabel}> Tốc độ gió:</Text>
               <Text style={styles.weatherValue}>
                 {duLieuThoiTiet.tocDoGio} km/h
               </Text>
@@ -166,7 +166,7 @@ const Bai03 = () => {
             <View style={styles.separator} />
 
             <View style={styles.weatherItem}>
-              <Text style={styles.weatherLabel}>📍 Tọa độ:</Text>
+              <Text style={styles.weatherLabel}> Tọa độ:</Text>
               <Text style={styles.weatherValue}>
                 {duLieuThoiTiet.viDo.toFixed(2)},{" "}
                 {duLieuThoiTiet.kinhDo.toFixed(2)}
@@ -176,7 +176,7 @@ const Bai03 = () => {
             <View style={styles.separator} />
 
             <View style={styles.weatherItem}>
-              <Text style={styles.weatherLabel}>⏰ Thời gian:</Text>
+              <Text style={styles.weatherLabel}> Thời gian:</Text>
               <Text style={styles.weatherValue}>
                 {dinhDangThoiGian(duLieuThoiTiet.thoiGian)}
               </Text>
